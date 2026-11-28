@@ -42,12 +42,12 @@ const backLabel = item.archived ? "Вернуться в архив" : "Верн
           <div class="news-photo-gallery" aria-label={item.mediaLabel}>
             {item.images.map((image, index) => (
               <figure>
-                <img src={`${base}${image.src}`} alt={image.alt} loading={index === 0 ? "eager" : "lazy"} />
+                <a href={`${base}${image.src}`} target="_blank" rel="noopener noreferrer" aria-label={`Открыть фотографию в полном размере: ${image.alt}`}><img src={`${base}${image.src}`} alt={image.alt} loading={index === 0 ? "eager" : "lazy"} /></a>
               </figure>
             ))}
           </div>
         ) : item.coverImage ? (
-          <img class="news-article-cover-image" src={`${base}${item.coverImage.src}`} alt={item.coverImage.alt} />
+          <a href={`${base}${item.coverImage.src}`} target="_blank" rel="noopener noreferrer" aria-label={`Открыть фотографию в полном размере: ${item.coverImage.alt}`}><img class="news-article-cover-image" src={`${base}${item.coverImage.src}`} alt={item.coverImage.alt} /></a>
         ) : item.media === "video" ? (
           <div class="photo-placeholder news-article-photo external-video-placeholder">
             <span class="external-video-play" aria-hidden="true">▶</span>

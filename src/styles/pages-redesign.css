@@ -954,6 +954,7 @@
 
 .news-catalog .editorial-news-featured .editorial-news-image {
   height: 100%;
+  max-height: none;
   min-height: 400px;
   aspect-ratio: auto;
 }

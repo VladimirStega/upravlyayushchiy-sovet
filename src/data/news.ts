@@ -74,6 +74,7 @@ export const news: NewsItem[] = [
   ],
   media: "photo",
   mediaLabel: "Фотография заседания Управляющего совета",
+  sourceUrl: "https://vk.ru/wall-104609113_14559",
   coverImage: { src: "/images/news/zasedanie-soveta-semya-goda-noyabr-2026.jpg", alt: "Участники заседания Управляющего совета за круглым столом" }
 },
 {
